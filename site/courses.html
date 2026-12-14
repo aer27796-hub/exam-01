@@ -1,0 +1,37 @@
+
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Языковой портал — учим языки с интересом и заботой.">
+<title>Курсы — Языковой портал</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/styles.css"><script src="js/script.js" defer></script>
+</head><body>
+<div class="announcement"><span class="announcement-dot"></span> Новым ученикам — пробный урок в подарок!</div>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-mark">я<span>!</span></span><span class="brand-name">языковой<span>портал</span></span></a>
+<button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="main-nav" aria-label="Основная навигация">
+<a class="" href="index.html">Главная</a>
+<a class="" href="about.html">О школе</a>
+<a class="active" href="courses.html">Курсы</a>
+<a class="" href="reviews.html">Отзывы</a>
+<a class="nav-cta" href="signup.html">Записаться <span>↗</span></a>
+</nav></div></header>
+
+<main id="top"><section class="page-hero section"><div class="container"><span class="eyebrow">ВЫБИРАЙ СВОЁ</span><h1>Какой язык <span>сегодня?</span></h1><p>Четыре направления, разные цели и один общий принцип: учиться с интересом и применять знания на практике.</p></div></section>
+<section class="section courses-page"><div class="container"><div class="course-grid">
+<article class="course-card"><div class="course-top english"><span class="course-emoji">🇬🇧</span><span class="level">A1 — C1</span><div class="course-word">hello<span>.</span></div></div><div class="course-info"><div class="course-meta">АНГЛИЙСКИЙ <span>01</span></div><h3>English club</h3><p>Для путешествий, учёбы и уверенного общения.</p><div class="course-bottom"><strong>от 650 ₽ <small>/ урок</small></strong><a class="round-arrow" href="signup.html?course=Английский">↗</a></div></div></article>
+<article class="course-card"><div class="course-top german"><span class="course-emoji">🇩🇪</span><span class="level">A1 — B2</span><div class="course-word">hallo<span>.</span></div></div><div class="course-info"><div class="course-meta">НЕМЕЦКИЙ <span>02</span></div><h3>Deutsch time</h3><p>Открой новые возможности для работы и жизни.</p><div class="course-bottom"><strong>от 700 ₽ <small>/ урок</small></strong><a class="round-arrow" href="signup.html?course=Немецкий">↗</a></div></div></article>
+<article class="course-card"><div class="course-top spanish"><span class="course-emoji">🇪🇸</span><span class="level">A1 — B2</span><div class="course-word">¡hola<span>!</span></div></div><div class="course-info"><div class="course-meta">ИСПАНСКИЙ <span>03</span></div><h3>Hola amigos</h3><p>Почувствуй ритм языка и культуру Испании.</p><div class="course-bottom"><strong>от 650 ₽ <small>/ урок</small></strong><a class="round-arrow" href="signup.html?course=Испанский">↗</a></div></div></article>
+<article class="course-card"><div class="course-top french"><span class="course-emoji">🇫🇷</span><span class="level">A1 — B2</span><div class="course-word">bonjour<span>.</span></div></div><div class="course-info"><div class="course-meta">ФРАНЦУЗСКИЙ <span>04</span></div><h3>Bonjour!</h3><p>Красивое звучание, новые знакомства и впечатления.</p><div class="course-bottom"><strong>от 750 ₽ <small>/ урок</small></strong><a class="round-arrow" href="signup.html?course=Французский">↗</a></div></div></article>
+</div></div></section><section class="section calculator-section"><div class="container calculator-layout"><div class="calculator-intro"><span class="eyebrow">ПЛАНИРУЙ УДОБНО</span><h2>Посчитаем твой <span>прогресс?</span></h2><p>Выбери язык, количество занятий и формат. Калькулятор покажет примерную стоимость обучения.</p></div><div class="calculator-card"><div class="calc-header"><div><span class="eyebrow">ТВОЙ ПЛАН</span><h3>Калькулятор стоимости</h3></div><span class="calc-icon">⌗</span></div><div class="calc-fields"><label>Язык<select id="calcCourse"><option value="650">Английский</option><option value="700">Немецкий</option><option value="650">Испанский</option><option value="750">Французский</option></select></label><label>Количество занятий <output id="lessonCount">8</output><input id="calcLessons" type="range" min="1" max="16" value="8"></label><fieldset><legend>Тариф</legend><label class="radio-option"><input type="radio" name="tariff" value="1" checked><span class="fake-radio"></span><span><b>Стандарт</b><small>Обычный темп</small></span></label><label class="radio-option"><input type="radio" name="tariff" value="0.9"><span class="fake-radio"></span><span><b>Комфорт</b><small>Скидка 10%</small></span></label><label class="radio-option"><input type="radio" name="tariff" value="0.85"><span class="fake-radio"></span><span><b>Интенсив</b><small>Скидка 15%</small></span></label></fieldset></div><div class="calc-result"><div><span>Примерная стоимость</span><strong id="calcTotal">5 200 ₽</strong></div><a class="button button-dark" href="signup.html">Записаться ↗</a></div><p class="calc-disclaimer">* Итоговая стоимость уточняется после консультации.</p></div></div></section></main>
+<footer class="site-footer"><div class="container footer-main">
+<a class="brand footer-brand" href="index.html"><span class="brand-mark">я<span>!</span></span><span class="brand-name">языковой<span>портал</span></span></a>
+<p>Учись с интересом.<br>Говори с миром.</p>
+<div class="footer-contact"><span>МЫ НА СВЯЗИ</span><a href="tel:+78005553535">+7 (800) 555-35-35</a><a href="mailto:hello@linguaportal.ru">hello@linguaportal.ru</a></div>
+<div class="footer-contact"><span>НАШ АДРЕС</span><p>г. Москва, ул. Солнечная, 12<br>Пн–Сб · 10:00–20:00</p></div>
+<a class="back-top" href="#top" aria-label="Наверх">↑</a></div>
+<div class="container footer-bottom"><span>© 2026 Языковой портал</span><span>С любовью к языкам и людям ✿</span><span>Учимся вместе</span></div></footer>
+</body></html>
